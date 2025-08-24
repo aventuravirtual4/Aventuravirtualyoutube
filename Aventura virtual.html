@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aventura Virtual</title>
+  <link rel="icon" href="https://via.placeholder.com/32x32.png?text=🎮">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1e1e1e, #0a0a0a);
+      color: #f0f0f0;
+    }
+
+    header {
+      background-color: #0d0d0d;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #00ffe6;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    .banner {
+      background-image: url('https://via.placeholder.com/1600x500/000000/00ffe6?text=Aventura+Virtual');
+      background-size: cover;
+      background-position: center;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2em;
+      text-shadow: 2px 2px 8px black;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #00ffe6;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #00b894;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #009973;
+    }
+
+    input, textarea {
+      width: 90%;
+      padding: 10px;
+      margin: 10px auto;
+      display: block;
+      border: 1px solid #555;
+      border-radius: 5px;
+      background-color: #2c2c2c;
+      color: white;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    ul li {
+      margin-bottom: 10px;
+    }
+
+    .social a {
+      color: #00ffe6;
+      margin: 0 10px;
+      text-decoration: none;
+    }
+
+    footer {
+      background-color: #0d0d0d;
+      color: #ccc;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Aventura Virtual</h1>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#conteudo">Conteúdo</a>
+      <a href="#videos">Vídeos</a>
+      <a href="#comunidade">Comunidade</a>
+      <a href="#curiosidades">Curiosidades</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="banner">
+    Bem-vindo à tua aventura digital!
+  </div>
+
+  <section id="sobre">
+    <h2>Sobre o Projeto</h2>
+    <p>O <strong>Aventura Virtual Gamer</strong> é um canal criado por <strong>pessoas gamers</strong> para te mostrar tecnologia com Jogos e outros divertidos. Aqui vais aprender a com facilidade, interações e mini-jogos e com quais dispositivos podes fazer isso.</p>
+  </section>
+
+  <section id="conteudo">
+    <h2>Inscreve-te no nosso canal</h2>
+    <ul>
+         </ul>
+    <button onclick="window.open('https://www.youtube.com/@Aventuravirtualgamer?sub_confirmation=1','_blank')">Subscreve o Canal</button>
+  </section>
+
+  <section id="videos">
+    <h2>Últimos Vídeos</h2>
+    <button onclick="window.open('https://www.youtube.com/@Aventuravirtualgamer','_blank')">Ver no YouTube</button>
+  </section>
+
+  <section id="comunidade">
+    <h2>Comunidade Gamer</h2>
+    <p>Partilha ideias, dúvidas e projetos. Junta-te ao Discord e conecta-te com outros aventureiros digitais!</p>
+    <button onclick="window.open('https://discord.gg/GZMnhP29','_blank')">Entrar no Discord</button>
+  </section>
+
+  <section id="curiosidades">
+    <h2>Curiosidades Digitais Gamers</h2>
+    <ul>
+      <li>🎮 Tetris cabe em menos de 30KB de código!</li>
+      <li>🕹️ Podes criar pixel art só com CSS.</li>
+
+      <!-- Podes adicionar +22 curiosidades aqui -->
+    </ul>
+    <button onclick="alert('Se gostaste iscreve-te no nosso canal e ativa o sininho de notificações para não perderes mais nenhum video.')">Gostaste?</button>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <form onsubmit="enviarFormulario(event)">
+      <input type="text" id="nome" placeholder="Nome" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <textarea id="mensagem" rows="4" placeholder="Mensagem" required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+    <p id="resposta"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Aventura Virtual | Todos os direitos reservados. 🎮</p>
+    <p>🌐 Liga-te nas redes:</p>
+    <div class="social">
+      <a href="https://discord.gg/GZMnhP29" target="_blank">💬 Discord</a> |
+      <a href="https://www.youtube.com/@Aventuravirtualgamer?sub_confirmation=1" target="_blank">📺 YouTube</a> |
+      <a href="https://https://www.reddit.com/user/No-Internal-1533" target="_blank">👾 Reddit</a>
+    </div>
+  </footer>
+
+  <script>
+    function enviarFormulario(event) {
+      event.preventDefault();
+      const nome = document.getElementById("nome").value;
+      const email = document.getElementById("email").value;
+      const mensagem = document.getElementById("mensagem").value;
+      if (nome && email && mensagem) {
+        document.getElementById("resposta").textContent = `Obrigado, ${nome}! Hugo vai entrar em contacto contigo.`;
+        document.getElementById("resposta").style.color = "#00ffe6";
+      } else {
+        document.getElementById("resposta").textContent = "Preenche todos os campos corretamente.";
+        document.getElementById("resposta").style.color = "red";
+      }
+    }
+  </script>
+
+</body>
+</html>
